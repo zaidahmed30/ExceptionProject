@@ -25,7 +25,7 @@ namespace ExceptionProject
             if (y % 2 > 0)
             {
                 //throw new ApplicationException("Divisor value cannot be odd number.");
-                throw new MyNsp.DivideByOddNoException();
+                throw new DivideByOddNoException();
             }
             int z = x / y;
             Console.WriteLine("The result is: " + z);
